@@ -1,0 +1,12 @@
+[project]
+name = "eddington"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fit-tool>=0.9.13",
+    "fitparse>=1.2.0",
+    "textual>=6.6.0",
+    "tqdm>=4.67.1",
+]
